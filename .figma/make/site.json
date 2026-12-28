@@ -1,0 +1,10 @@
+{
+  "description": "Explore Jagadeesh’s UI/UX design portfolio, featuring creative project previews, design skills, process, and contact links for potential collaborators and clients.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
